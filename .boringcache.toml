@@ -1,0 +1,5 @@
+workspace = "boringcache/wordcraft-pilot"
+
+[adapters.sccache]
+tag = "wordcraft-pr10474-sccache-20261211"
+no-git = true
